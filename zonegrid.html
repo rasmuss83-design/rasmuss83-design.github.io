@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ZoneGrid - Block Puzzle by NomiGames for Android. Clear lines and 3 × 3 zones, take on Zone Challenges and climb the daily and weekly leaderboards.">
+<meta name="theme-color" content="#0b0c20">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%20width%3D%2236%22%20height%3D%2236%22%20aria-hidden%3D%22true%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%225%22%20fill%3D%22%23a398ff%22%2F%3E%3Crect%20x%3D%2221%22%20y%3D%221%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%225%22%20fill%3D%22%23ffd04b%22%2F%3E%3Crect%20x%3D%221%22%20y%3D%2221%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%225%22%20fill%3D%22%234de3d3%22%2F%3E%3Crect%20x%3D%2221%22%20y%3D%2221%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%225%22%20fill%3D%22%23fc639d%22%2F%3E%3C%2Fsvg%3E">
+<title>ZoneGrid - Block Puzzle | NomiGames</title>
+<style>
+:root{color-scheme:dark;--paper:#0b0c20;--bright:#f9f9ff;--ink:#c9cbe2;--line:#ffffff24;--mint:#68eedb;--sun:#ffd360;font:17px/1.62 system-ui, -apple-system, 'Segoe UI', sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:radial-gradient(ellipse 60% 590px at 78% 215px,#31236b88,transparent),var(--paper);overflow-wrap:anywhere}
+a{color:var(--mint);text-underline-offset:.23em;text-decoration-thickness:1px}
+a:hover{color:white}a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:5px}
+.skip{position:absolute;top:-100px;left:5%;background:var(--paper);z-index:2;padding:.6em}.skip:focus{top:0}
+.frame{width:min(1120px,89%);margin:auto}
+header,.foot,nav,.brand{display:flex;align-items:center;gap:1rem}
+header,.foot{justify-content:space-between;padding:1.35rem 0;border-bottom:1px solid var(--line)}
+nav{gap:clamp(1rem,3vw,2.35rem);font-size:.9rem;font-weight:550}
+nav a,.brand{color:var(--ink);text-decoration:none}
+nav a[aria-current]{color:var(--mint);text-decoration:underline;text-underline-offset:.5em}
+.brand{font-weight:800;font-size:1.23rem;letter-spacing:-.055em;color:var(--bright);gap:.62rem}
+.brand svg{width:1.48em;height:auto;transform:rotate(-7deg)}
+.foot{border-top:1px solid var(--line);border-bottom:0;padding:1.5rem 0 2.2rem;flex-wrap:wrap;font-size:.82rem}
+.foot nav{font-size:inherit}
+h1,h2,h3{margin:0;line-height:1.15;color:var(--bright);letter-spacing:-.04em;text-wrap:balance}
+h2{font-size:1.47rem}
+p{margin:.75rem 0 0}
+.eyebrow{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:var(--mint);font-weight:750;margin:0}
+.legal{width:min(740px,100%);margin:clamp(2.25rem,6vw,4.5rem) auto}
+.legal h1{font-size:clamp(2.3rem,5.4vw,3.65rem);margin:.54rem 0 .6rem}
+.legal h2{font-size:1.37rem;margin-top:2rem;scroll-margin-top:1.5rem}
+.legal .intro{font-size:1.11rem;color:var(--bright);margin-top:1.35rem}
+.date{font-size:.88rem;margin:0;color:#acafd1}
+li{margin:.56rem 0} ul,ol{padding-inline-start:1.28rem}
+strong{color:var(--bright)}
+.jump{display:flex;gap:.52rem 1.15rem;flex-wrap:wrap;font-size:.91rem;border-block:1px solid var(--line);margin:1.5rem 0;padding:1rem 0}
+.callout{border-left:3px solid var(--mint);background:#66eeda0c;padding:1.15rem 1.3rem;margin-top:2rem;scroll-margin-top:1.5rem}
+.callout h2{margin:0}
+@media(max-width:655px){
+:root{font-size:16px}header,.foot{flex-direction:column;gap:1rem;padding-block:1rem}
+nav{font-size:.845rem;gap:1.25rem;flex-wrap:wrap;justify-content:center}
+.foot{text-align:center} .legal h1{font-size:2.2rem}.callout{padding:1rem}}
+@media print{body{background:white}body,p,h1,h2,h3,a,.date,.eyebrow,.brand,strong{color:black}header nav,.foot,.jump,.skip{display:none}.frame,.legal{width:100%;margin:0}h2{break-after:avoid}p,li{orphans:3;widows:3}}
+
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:4%;padding:clamp(2.75rem,5vw,4.4rem) 0}
+.hero h1{margin:1rem 0 1.2rem;font-weight:900;font-size:clamp(3.85rem,8.5vw,6.8rem);letter-spacing:-.079em;line-height:1.02;text-shadow:0 .047em 0 #3a2d74}
+.hero h1 span{color:var(--sun)}
+.hero h1 small{display:block;font-size:.31em;line-height:1.4;letter-spacing:.007em;margin-top:.3em;text-shadow:none}
+.lede{font-size:clamp(1.06rem,1.68vw,1.23rem);max-width:25em;text-wrap:pretty}
+.cta{display:inline-flex;align-items:center;gap:1rem;margin-top:1.6rem;background:var(--sun);color:#221737;font-weight:780;border-radius:14px;box-shadow:0 .23rem 0 #c37a29;font-size:1rem;text-decoration:none;padding:.7rem 1.32rem}
+.cta:hover{background:#ffe495;color:#221737}
+figure{margin:0 auto;width:min(100%,407px);text-align:center;position:relative}
+figure:before{content:'';position:absolute;inset:-13% -5% 0;background:radial-gradient(ellipse,#7549ea60,transparent 68%);z-index:-1}
+.board{display:block;width:100%;max-width:100%;height:auto;filter:drop-shadow(0 15px 22px #07051f88)}
+figcaption{position:relative;margin:1rem auto 0;font-size:.84rem;line-height:1.45}
+figcaption button{color:var(--mint);background:none;border:0;font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:.22em;padding:.38rem .58rem}
+figcaption button:hover{color:white}
+[hidden]{display:none!important}
+#guide{border-top:1px solid var(--line);padding:2.3rem 0;display:grid;grid-template-columns:repeat(3,1fr);gap:4%;scroll-margin-top:1rem}
+#guide p{font-size:.95rem}#guide h2{font-size:1.25rem}
+#guide h2:before{content:'';width:.58em;height:.58em;display:inline-block;background:#ffa649;border-radius:.14em;margin-right:.48em}
+#guide section:nth-child(2) h2:before{background:#fc639d}#guide section:nth-child(3) h2:before{background:#64e9db}
+.info{border-top:1px solid var(--line);padding:2.4rem 0;display:grid;grid-template-columns:2fr 1fr;gap:6%;font-size:.96rem}
+.info h2{font-size:1.28rem}
+.gone .clear,.gone .target{opacity:0}
+.gone #zone{opacity:1}
+#zone{opacity:0}
+@media(max-width:800px){
+.hero{grid-template-columns:1fr;text-align:center;gap:2.3rem;padding:2.2rem 0 1.6rem}
+.hero h1{font-size:clamp(3.1rem,16vw,6rem)}
+.lede{margin:auto}.cta{display:none}figure{width:min(100%,356px)}
+#guide,.info{grid-template-columns:1fr;gap:1.8rem;padding:2rem 0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="frame">
+<header><a class="brand" href="zonegrid.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><rect x="1" y="1" width="18" height="18" rx="5" fill="#a398ff"/><rect x="21" y="1" width="18" height="18" rx="5" fill="#ffd04b"/><rect x="1" y="21" width="18" height="18" rx="5" fill="#4de3d3"/><rect x="21" y="21" width="18" height="18" rx="5" fill="#fc639d"/></svg>NomiGames</a><nav aria-label="Main"><a href="zonegrid.html" aria-current="page">Game</a><a href="zonegrid-privacy.html">Privacy Policy</a><a href="zonegrid-terms.html">Terms of Service</a></nav></header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+<div>
+<p class="eyebrow">An Android game by NomiGames</p>
+<h1 id="title">Zone<span>Grid</span><small>Block Puzzle</small></h1>
+<p class="lede">One piece can clear a row and a whole zone. Fit blocks onto a 9 × 9 board, keep your combos going and leave room for the next move.</p>
+<a class="cta" href="#guide">How to play <span aria-hidden="true">↓</span></a>
+</div>
+<figure id="example">
+<svg class="board" viewBox="0 0 418 423" role="img" aria-label="A sample nine by nine board. An L-shaped piece fits the three outlined squares to complete the middle row and centre zone." xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="frame" x2="0" y2="1"><stop stop-color="#ada6ff"/><stop offset="1" stop-color="#6950ce"/></linearGradient><linearGradient id="colb" x2="0" y2="1"><stop stop-color="#6fb9ff"/><stop offset=".45" stop-color="#2479f7"/><stop offset="1" stop-color="#2479f7"/></linearGradient><g id="tileb"><rect width="39" height="40" rx="8" fill="#1245bb"/><rect width="39" height="35.5" rx="8" fill="url(#colb)"/><path d="M4 9Q4 4 10 4H30" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></g><linearGradient id="colg" x2="0" y2="1"><stop stop-color="#8ffad6"/><stop offset=".45" stop-color="#16cd9e"/><stop offset="1" stop-color="#16cd9e"/></linearGradient><g id="tileg"><rect width="39" height="40" rx="8" fill="#008771"/><rect width="39" height="35.5" rx="8" fill="url(#colg)"/><path d="M4 9Q4 4 10 4H30" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></g><linearGradient id="colv" x2="0" y2="1"><stop stop-color="#c4a1ff"/><stop offset=".45" stop-color="#9258f2"/><stop offset="1" stop-color="#9258f2"/></linearGradient><g id="tilev"><rect width="39" height="40" rx="8" fill="#5229b9"/><rect width="39" height="35.5" rx="8" fill="url(#colv)"/><path d="M4 9Q4 4 10 4H30" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></g><linearGradient id="colp" x2="0" y2="1"><stop stop-color="#ff9ace"/><stop offset=".45" stop-color="#fb4d9c"/><stop offset="1" stop-color="#fb4d9c"/></linearGradient><g id="tilep"><rect width="39" height="40" rx="8" fill="#ad2159"/><rect width="39" height="35.5" rx="8" fill="url(#colp)"/><path d="M4 9Q4 4 10 4H30" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></g><linearGradient id="colo" x2="0" y2="1"><stop stop-color="#ffca79"/><stop offset=".45" stop-color="#ff923d"/><stop offset="1" stop-color="#ff923d"/></linearGradient><g id="tileo"><rect width="39" height="40" rx="8" fill="#c55412"/><rect width="39" height="35.5" rx="8" fill="url(#colo)"/><path d="M4 9Q4 4 10 4H30" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></g><linearGradient id="colr" x2="0" y2="1"><stop stop-color="#ff9899"/><stop offset=".45" stop-color="#fd6065"/><stop offset="1" stop-color="#fd6065"/></linearGradient><g id="tiler"><rect width="39" height="40" rx="8" fill="#b02b4e"/><rect width="39" height="35.5" rx="8" fill="url(#colr)"/><path d="M4 9Q4 4 10 4H30" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></g><linearGradient id="cola" x2="0" y2="1"><stop stop-color="#fff38a"/><stop offset=".45" stop-color="#ffca39"/><stop offset="1" stop-color="#ffca39"/></linearGradient><g id="tilea"><rect width="39" height="40" rx="8" fill="#c88213"/><rect width="39" height="35.5" rx="8" fill="url(#cola)"/><path d="M4 9Q4 4 10 4H30" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></g><linearGradient id="colc" x2="0" y2="1"><stop stop-color="#7ff5ff"/><stop offset=".45" stop-color="#29c6fd"/><stop offset="1" stop-color="#29c6fd"/></linearGradient><g id="tilec"><rect width="39" height="40" rx="8" fill="#1187cf"/><rect width="39" height="35.5" rx="8" fill="url(#colc)"/><path d="M4 9Q4 4 10 4H30" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></g></defs>
+<rect y="5" width="418" height="418" rx="29" fill="#392c88"/>
+<rect width="418" height="418" rx="29" fill="url(#frame)"/>
+<rect x="4" y="4" width="410" height="410" rx="25" fill="#261b5f"/>
+<rect x="9" y="9" width="400" height="400" rx="21" fill="#100d32"/>
+<path d="M143 15V403M275 15V403M15 143H403M15 275H403" stroke="#a098ff" stroke-width="2.5" opacity=".75"/><rect x="15.5" y="15.5" width="39" height="39" rx="7" fill="#282054"/><rect x="57.5" y="15.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileb" x="57.5" y="15.5"/><rect x="99.5" y="15.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileb" x="99.5" y="15.5"/><rect x="147.5" y="15.5" width="39" height="39" rx="7" fill="#282054"/><rect x="189.5" y="15.5" width="39" height="39" rx="7" fill="#282054"/><rect x="231.5" y="15.5" width="39" height="39" rx="7" fill="#282054"/><rect x="279.5" y="15.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilev" x="279.5" y="15.5"/><rect x="321.5" y="15.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilev" x="321.5" y="15.5"/><rect x="363.5" y="15.5" width="39" height="39" rx="7" fill="#282054"/><rect x="15.5" y="57.5" width="39" height="39" rx="7" fill="#282054"/><rect x="57.5" y="57.5" width="39" height="39" rx="7" fill="#282054"/><rect x="99.5" y="57.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileb" x="99.5" y="57.5"/><rect x="147.5" y="57.5" width="39" height="39" rx="7" fill="#282054"/><rect x="189.5" y="57.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileg" x="189.5" y="57.5"/><rect x="231.5" y="57.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileg" x="231.5" y="57.5"/><rect x="279.5" y="57.5" width="39" height="39" rx="7" fill="#282054"/><rect x="321.5" y="57.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilev" x="321.5" y="57.5"/><rect x="363.5" y="57.5" width="39" height="39" rx="7" fill="#282054"/><rect x="15.5" y="99.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileo" x="15.5" y="99.5"/><rect x="57.5" y="99.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileo" x="57.5" y="99.5"/><rect x="99.5" y="99.5" width="39" height="39" rx="7" fill="#282054"/><rect x="147.5" y="99.5" width="39" height="39" rx="7" fill="#282054"/><rect x="189.5" y="99.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileg" x="189.5" y="99.5"/><rect x="231.5" y="99.5" width="39" height="39" rx="7" fill="#282054"/><rect x="279.5" y="99.5" width="39" height="39" rx="7" fill="#282054"/><rect x="321.5" y="99.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilep" x="321.5" y="99.5"/><rect x="363.5" y="99.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilep" x="363.5" y="99.5"/><rect x="15.5" y="147.5" width="39" height="39" rx="7" fill="#282054"/><rect x="57.5" y="147.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileo" x="57.5" y="147.5"/><rect x="99.5" y="147.5" width="39" height="39" rx="7" fill="#282054"/><rect x="147.5" y="147.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tilea" x="147.5" y="147.5"/><rect x="189.5" y="147.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tilea" x="189.5" y="147.5"/><rect x="231.5" y="147.5" width="39" height="39" rx="7" fill="#282054"/><rect class="target" x="233.0" y="149.0" width="36" height="36" rx="7" stroke="#92ffee" stroke-dasharray="6 3" stroke-width="2.7" fill="#155965"/><rect x="279.5" y="147.5" width="39" height="39" rx="7" fill="#282054"/><rect x="321.5" y="147.5" width="39" height="39" rx="7" fill="#282054"/><rect x="363.5" y="147.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilep" x="363.5" y="147.5"/><rect x="15.5" y="189.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tileg" x="15.5" y="189.5"/><rect x="57.5" y="189.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tileb" x="57.5" y="189.5"/><rect x="99.5" y="189.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tileb" x="99.5" y="189.5"/><rect x="147.5" y="189.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tilea" x="147.5" y="189.5"/><rect x="189.5" y="189.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tilea" x="189.5" y="189.5"/><rect x="231.5" y="189.5" width="39" height="39" rx="7" fill="#282054"/><rect class="target" x="233.0" y="191.0" width="36" height="36" rx="7" stroke="#92ffee" stroke-dasharray="6 3" stroke-width="2.7" fill="#155965"/><rect x="279.5" y="189.5" width="39" height="39" rx="7" fill="#282054"/><rect class="target" x="281.0" y="191.0" width="36" height="36" rx="7" stroke="#92ffee" stroke-dasharray="6 3" stroke-width="2.7" fill="#155965"/><rect x="321.5" y="189.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tilev" x="321.5" y="189.5"/><rect x="363.5" y="189.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tilev" x="363.5" y="189.5"/><rect x="15.5" y="231.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileg" x="15.5" y="231.5"/><rect x="57.5" y="231.5" width="39" height="39" rx="7" fill="#282054"/><rect x="99.5" y="231.5" width="39" height="39" rx="7" fill="#282054"/><rect x="147.5" y="231.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tiler" x="147.5" y="231.5"/><rect x="189.5" y="231.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tiler" x="189.5" y="231.5"/><rect x="231.5" y="231.5" width="39" height="39" rx="7" fill="#282054"/><use class="clear" href="#tiler" x="231.5" y="231.5"/><rect x="279.5" y="231.5" width="39" height="39" rx="7" fill="#282054"/><rect x="321.5" y="231.5" width="39" height="39" rx="7" fill="#282054"/><rect x="363.5" y="231.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilev" x="363.5" y="231.5"/><rect x="15.5" y="279.5" width="39" height="39" rx="7" fill="#282054"/><rect x="57.5" y="279.5" width="39" height="39" rx="7" fill="#282054"/><rect x="99.5" y="279.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilev" x="99.5" y="279.5"/><rect x="147.5" y="279.5" width="39" height="39" rx="7" fill="#282054"/><rect x="189.5" y="279.5" width="39" height="39" rx="7" fill="#282054"/><rect x="231.5" y="279.5" width="39" height="39" rx="7" fill="#282054"/><rect x="279.5" y="279.5" width="39" height="39" rx="7" fill="#282054"/><rect x="321.5" y="279.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilec" x="321.5" y="279.5"/><rect x="363.5" y="279.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilec" x="363.5" y="279.5"/><rect x="15.5" y="321.5" width="39" height="39" rx="7" fill="#282054"/><rect x="57.5" y="321.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilev" x="57.5" y="321.5"/><rect x="99.5" y="321.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilev" x="99.5" y="321.5"/><rect x="147.5" y="321.5" width="39" height="39" rx="7" fill="#282054"/><rect x="189.5" y="321.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileo" x="189.5" y="321.5"/><rect x="231.5" y="321.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileo" x="231.5" y="321.5"/><rect x="279.5" y="321.5" width="39" height="39" rx="7" fill="#282054"/><rect x="321.5" y="321.5" width="39" height="39" rx="7" fill="#282054"/><rect x="363.5" y="321.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilec" x="363.5" y="321.5"/><rect x="15.5" y="363.5" width="39" height="39" rx="7" fill="#282054"/><rect x="57.5" y="363.5" width="39" height="39" rx="7" fill="#282054"/><rect x="99.5" y="363.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tilep" x="99.5" y="363.5"/><rect x="147.5" y="363.5" width="39" height="39" rx="7" fill="#282054"/><rect x="189.5" y="363.5" width="39" height="39" rx="7" fill="#282054"/><rect x="231.5" y="363.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileo" x="231.5" y="363.5"/><rect x="279.5" y="363.5" width="39" height="39" rx="7" fill="#282054"/><rect x="321.5" y="363.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileg" x="321.5" y="363.5"/><rect x="363.5" y="363.5" width="39" height="39" rx="7" fill="#282054"/><use class="stay" href="#tileg" x="363.5" y="363.5"/><path id="zone" stroke="#71efd5" stroke-width="3" fill="#39eacf22" d="M143 143H275V275H143Z"/></svg>
+<figcaption><span id="caption" aria-live="polite">The L fits the three outlined squares.</span>
+<button type="button" id="try" hidden>Try the move</button></figcaption>
+</figure></section>
+<div id="guide">
+<section><h2>Clear the board</h2><p>Drag a piece onto empty squares. Fill a row, a column or a 3 × 3 zone to clear it. The run ends when none of your pieces fit.</p></section>
+<section><h2>Win a Zone Challenge</h2><p>When a challenge appears, clear that same zone again before the move counter runs out to earn a bonus.</p></section>
+<section><h2>Climb the rankings</h2><p>Compare scores on daily and weekly leaderboards. Your placement can earn Ranking Points towards the global standings.</p></section>
+</div>
+<div class="info">
+<section><h2>Your player profile</h2>
+<p>Play as a guest or connect Google Play Games. With your permission, ZoneGrid uses your Play Games identity to sign you in through Unity, show your player name on leaderboards and restore saved details such as your best score on another device.</p>
+<p>Read the <a href="zonegrid-privacy.html">Privacy Policy</a> to learn how we handle player data and advertising.</p></section>
+<section><h2>Game support</h2><p>Need help with ZoneGrid? Tell us what happened and which device you use.</p>
+<p><a href="mailto:rasmuss83@gmail.com?subject=ZoneGrid%20support">rasmuss83@gmail.com</a></p>
+<p><a href="zonegrid-privacy.html#delete">Request account deletion</a></p></section>
+</div>
+<script>
+const button = document.getElementById('try');
+button.hidden = false;
+button.addEventListener('click', () => {
+  const solved = document.getElementById('example').classList.toggle('gone');
+  document.getElementById('caption').textContent = solved ? 'One row and one zone cleared!' : 'The L fits the three outlined squares.';
+  button.textContent = solved ? 'Reset board' : 'Try the move';
+  document.querySelector('.board').setAttribute('aria-label', solved ? 'After placing the L, the middle row and centre zone have cleared.' : 'The L-shaped piece fits the three outlined squares on the board.');
+});
+</script></main>
+<footer class="foot"><span>© 2026 NomiGames · Norway</span><nav aria-label="Footer"><a href="zonegrid.html" aria-current="page">Game</a><a href="zonegrid-privacy.html">Privacy Policy</a><a href="zonegrid-terms.html">Terms of Service</a></nav></footer>
+</div>
+</body>
+</html>
